@@ -1,0 +1,76 @@
+label{
+    font-weight: bold;
+}
+#imgdiv {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;          
+  display: flex;            
+  align-items: center;       
+  justify-content: center;  
+  background-color: aqua;    
+}
+
+#playerImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;         
+}
+h3{
+    margin-top: 20px;
+    margin-left: 45px;
+    text-decoration: underline;
+}
+#dname{
+    font-size: 20px;
+    margin-left: 42px;
+    font-weight: bolder;
+    text-decoration: underline;
+}
+#dcareer{
+    font-size: 20px;
+    font-weight: normal;
+    
+}
+#editbtn{
+    color: green;
+    height:35px;
+    width: 65px;
+    font-weight: bold;
+    border: none;
+    background-color: #F7C85C;
+    border-radius: 20%;
+    float: right;
+}
+.form{
+    background-color: #CFECF3;
+}
+#Addbtn{
+    color: black;
+    font-weight: bold;
+    float: right;
+    margin-right: 25px;
+    background-color: #F9B2D7;
+    border: none;
+    border-radius: 20%;
+    height: 35px;
+}
+.container{
+    background-color: #DAF9DE;
+}
+p{
+    text-decoration: none;
+    
+}
+#stats th, 
+#stats td {
+  padding: 8px 12px;   
+}
+#searchbtn{
+    background-color: #F3BE7A;
+    border: none;
+    border-radius: 20%;
+    width: 65px;
+    height: 30px;
+}
